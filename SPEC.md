@@ -97,4 +97,20 @@ from `add-provider`. The download ceiling is lower than ideas 1–5 (the niche's
 
 ## Status (update after each working session)
 
-- v0.1: not started
+### 2026-12-27 — v0.1 complete (local only; not pushed or published)
+
+- Built: zero-runtime-dependency TypeScript ESM CLI (`npx agent-quota`, `--json`,
+  `--short`, `--provider <id>`, `--home <dir>`), 5 read-only adapters
+  (`openrouter`, `claude`, `codex`, `glm`, `moonshot`), 5 s timeout, soft failures,
+  no token printing/storage/refresh, no disk cache, no background process.
+- Tests: 19 `node --test` tests against recorded JSON fixtures (no live network):
+  adapter parsing, missing/corrupt credential files, 401 error redaction, timeout,
+  table/short snapshots, `--json` shape snapshot, CLI arg handling.
+- Docs: `README.md` (install line, sample table, supported matrix, statusline
+  snippet), `docs/SOURCES.md` (signal, endpoint, documented yes/no, verification,
+  unsupported list).
+- Gate: `npm run typecheck && npm test && npm run build` green before each commit.
+- Unverified: no live provider calls were made (no real credentials used).
+  Response parsing is verified against documented/recorded JSON shapes only.
+- Next: owner live smoke test with real credentials, then publish to npm and
+  create remote repo when ready (all deliberately not done per the rules).
