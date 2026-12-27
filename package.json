@@ -1,5 +1,5 @@
 {
-  "name": "agent-quota",
+  "name": "@anes201/agent-quota",
   "version": "0.1.0",
   "description": "See what is left on every coding plan you pay for: Claude, Codex, OpenRouter, GLM, Kimi. One command, one table, a --short statusline line.",
   "type": "module",

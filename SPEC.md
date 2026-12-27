@@ -1,6 +1,6 @@
 # agent-quota — spec
 
-**Mission.** `npx agent-quota` shows what is left on every coding plan you pay for —
+**Mission.** `npx @anes201/agent-quota` shows what is left on every coding plan you pay for —
 Claude, Codex, OpenRouter, GLM, Kimi, MiniMax, Copilot… — one command, one table, and
 a `--short` line you can put in a statusline.
 
@@ -33,11 +33,11 @@ without spending quota, mark it "unsupported".
 
 ### CLI
 
-    npx agent-quota                   # table: provider | plan | window | used | resets in
-    npx agent-quota --json
-    npx agent-quota --short            # one line, statusline-ish
-    npx agent-quota --provider openrouter
-    npx agent-quota --home <dir>       # override $HOME for tests
+    npx @anes201/agent-quota                   # table: provider | plan | window | used | resets in
+    npx @anes201/agent-quota --json
+    npx @anes201/agent-quota --short            # one line, statusline-ish
+    npx @anes201/agent-quota --provider openrouter
+    npx @anes201/agent-quota --home <dir>       # override $HOME for tests
 
 Output example (illustrative):
 
@@ -99,7 +99,7 @@ from `add-provider`. The download ceiling is lower than ideas 1–5 (the niche's
 
 ### 2026-12-27 — v0.1 complete (local only; not pushed or published)
 
-- Built: zero-runtime-dependency TypeScript ESM CLI (`npx agent-quota`, `--json`,
+- Built: zero-runtime-dependency TypeScript ESM CLI (`npx @anes201/agent-quota`, `--json`,
   `--short`, `--provider <id>`, `--home <dir>`), 5 read-only adapters
   (`openrouter`, `claude`, `codex`, `glm`, `moonshot`), 5 s timeout, soft failures,
   no token printing/storage/refresh, no disk cache, no background process.
