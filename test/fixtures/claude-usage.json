@@ -1,0 +1,15 @@
+{
+  "five_hour": {
+    "utilization": 42.0,
+    "resets_at": "2026-12-27T14:11:00.000Z"
+  },
+  "seven_day": {
+    "utilization": 18.0,
+    "resets_at": "2027-01-01T00:00:00.000Z"
+  },
+  "seven_day_opus": null,
+  "seven_day_sonnet": null,
+  "extra_usage": {
+    "is_enabled": false
+  }
+}

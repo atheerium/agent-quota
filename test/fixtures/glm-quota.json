@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "msg": "ok",
+  "data": {
+    "limits": [
+      {
+        "type": "TOKENS_LIMIT",
+        "unit": 3,
+        "number": 5,
+        "percentage": 1,
+        "nextResetTime": 1798390800000
+      },
+      {
+        "type": "TOKENS_LIMIT",
+        "unit": 6,
+        "number": 1,
+        "percentage": 37,
+        "nextResetTime": 1798804800000
+      },
+      {
+        "type": "TIME_LIMIT",
+        "unit": 5,
+        "number": 1,
+        "usage": 100,
+        "currentValue": 12,
+        "remaining": 88,
+        "percentage": 12,
+        "nextResetTime": 1798804800000,
+        "usageDetails": [
+          { "modelCode": "search-prime", "usage": 0 }
+        ]
+      }
+    ],
+    "level": "lite"
+  },
+  "success": true
+}
