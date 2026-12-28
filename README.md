@@ -1,5 +1,7 @@
 # agent-quota
 
+Part of the [Atheerium](https://atheerium.com) toolkit.
+
 See what is left on every coding plan you pay for: Claude, Codex, OpenRouter, GLM,
 Kimi. One command, one table, and a `--short` line for your statusline.
 
@@ -7,17 +9,17 @@ Read-only. No tokens are printed, stored, refreshed, or sent anywhere except the
 provider's own usage endpoint.
 
 ```bash
-npx @anes201/agent-quota
+npx @atheerium/agent-quota
 ```
 
 ## Usage
 
 ```bash
-npx @anes201/agent-quota                        # table: provider | plan | window | used | resets in
-npx @anes201/agent-quota --json                 # machine-readable report
-npx @anes201/agent-quota --short                # one line, statusline-ish
-npx @anes201/agent-quota --provider openrouter  # only one provider
-npx @anes201/agent-quota --home /tmp/fake-home  # override $HOME (for tests)
+npx @atheerium/agent-quota                        # table: provider | plan | window | used | resets in
+npx @atheerium/agent-quota --json                 # machine-readable report
+npx @atheerium/agent-quota --short                # one line, statusline-ish
+npx @atheerium/agent-quota --provider openrouter  # only one provider
+npx @atheerium/agent-quota --home /tmp/fake-home  # override $HOME (for tests)
 ```
 
 Sample output:

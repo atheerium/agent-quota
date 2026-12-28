@@ -46,7 +46,7 @@ export async function getJson(
         method: "GET",
         headers: {
           Accept: "application/json",
-          "User-Agent": "agent-quota/0.1.0",
+          "User-Agent": "agent-quota/0.1.2",
           ...headers,
         },
         signal: controller.signal,
