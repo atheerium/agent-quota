@@ -1,6 +1,6 @@
 {
   "name": "@anes201/agent-quota",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See what is left on every coding plan you pay for: Claude, Codex, OpenRouter, GLM, Kimi. One command, one table, a --short statusline line.",
   "type": "module",
   "license": "MIT",
@@ -32,5 +32,13 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atheerium/agent-quota.git"
+  },
+  "homepage": "https://github.com/atheerium/agent-quota#readme",
+  "bugs": {
+    "url": "https://github.com/atheerium/agent-quota/issues"
   }
 }
